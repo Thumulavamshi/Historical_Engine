@@ -1,0 +1,13 @@
+1. https://api.sportradar.com/nba/trial/v8/en/games/e911202b-9ad9-4ff5-9d07-249b19cc4748/summary.json
+2. https://api.sportradar.com/nba/trial/v8/en/games/e911202b-9ad9-4ff5-9d07-249b19cc4748/boxscore.json
+3. https://api.sportradar.com/nba/trial/v8/en/games/2020/PST/schedule.json
+4. https://api.sportradar.com/nba/trial/v8/en/league/hierarchy.json
+5. https://api.sportradar.com/nba/trial/v8/en/league/teams.json
+6. https://api.sportradar.com/nba/trial/v8/en/league/seasons.json
+7. https://api.sportradar.com/nba/trial/v8/en/teams/583eca2f-fb46-11e1-82cb-f4ce4684ea4c/profile.json
+8. https://api.sportradar.com/nba/trial/v8/en/seasons/2021/REG/teams/583ec773-fb46-11e1-82cb-f4ce4684ea4c/statistics.json
+9. https://api.sportradar.com/nba/trial/v8/en/players/ad389979-d1d5-4f26-ad64-3e516b3373a3/profile.json
+10. https://api.sportradar.com/nba/trial/v8/en/league/injuries.json
+11. https://api.sportradar.com/nba/trial/v8/en/seasons/2021/REG/standings.json
+12. https://api.sportradar.com/nba/trial/v8/en/league/2021/02/21/transfers.json
+13. https://api.sportradar.com/nba/trial/v8/en/games/89fa8b67-a2e5-459d-8769-decaac17c2ae/pbp.json
